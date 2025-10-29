@@ -117,7 +117,7 @@ Menghitung total belanja sementara (subtotal).
 f. Proses Pembayaran (Checkout)
 void checkout() {
   if (_cart.isEmpty) {
-    print('\n⚠️ Keranjang kosong. Tidak bisa melakukan pembayaran.');
+    print('\n Keranjang kosong. Tidak bisa melakukan pembayaran.');
     return;
   }
 
@@ -205,10 +205,10 @@ void main() {
         break;
       case '5':
         isRunning = false;
-        print('\n👋 Sistem Kasir dimatikan. Sampai jumpa!');
+        print('\n Sistem Kasir dimatikan. Sampai jumpa!');
         break;
       default:
-        print('\n⚠️ Opsi tidak valid. Silakan pilih 1 sampai 5.');
+        print('\n Opsi tidak valid. Silakan pilih 1 sampai 5.');
     }
   }
 }
